@@ -22,6 +22,7 @@
 
 	wf012fbm: wf012fbm {
 		id = <0x1>;
+		panel_name = "R11-BOE-WF012FBM";
 		/* 0: video mode, 1: DP command mode, 2: MIPI command mode */
 		mode = <2>;
 		resolution = <384 384>;
